@@ -1,14 +1,13 @@
-
-from django.http import HttpResponse, JsonResponse
-
-
-def http_test(request):
-    return HttpResponse("hello")
+from django.shortcuts import render
+from django.http import HttpResponse
 
 
-def json_test(request):
-    return JsonResponse({"name": "ali"})
-
-
-def home(request):
+def home_page_view(request):
     return HttpResponse("home page !")
+
+
+def contact(request):
+    return render(request,"pages/contact.html")
+
+def about(request):
+    return render(request,"pages/about.html")
