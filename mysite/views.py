@@ -1,4 +1,5 @@
 from django.shortcuts import render
 
 def test(request):
-    return render(request,"pages/test.html")
+    context={'name':"ali"}
+    return render(request,"pages/test.html",context)
